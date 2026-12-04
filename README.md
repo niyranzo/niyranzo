@@ -123,8 +123,11 @@ integrated into real-world web applications.
 </p>
 
 <p align="center">
-  <a href="https://web-niyranzo.vercel.app/">
+  <a href="https://github.com/niyranzo/portfolio-nicole">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://web-niyranzo.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-FF69B4?style=for-the-badge&logo=googlechrome&logoColor=white" />
   </a>
 </p>
 

@@ -92,7 +92,7 @@ integrated into real-world web applications.
 </p>
 
 <p align="center">
-  <a href="https://github.com/niyranzo">
+  <a href="https://github.com/niyranzo/qivetProyectoFinal">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 </p>
@@ -107,7 +107,7 @@ integrated into real-world web applications.
 
 <p align="center">
   <img
-    src="https://raw.githubusercontent.com/niyranzo/niyranzo/main/assets/portfolio.png"
+    src="https://raw.githubusercontent.com/niyranzo/niyranzo/main/assets/web.png"
     width="90%"
     alt="Proyecto Web"
   />
@@ -123,7 +123,7 @@ integrated into real-world web applications.
 </p>
 
 <p align="center">
-  <a href="https://github.com/niyranzo">
+  <a href="https://web-niyranzo.vercel.app/">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 </p>
@@ -173,7 +173,7 @@ IES Politécnico Hermenegildo Lanz — Granada
 
 ## જ⁀➴Let's Connect
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-FF6F91?style=for-the-badge&logo=googlechrome&logoColor=white)](https://niyranzo.github.io/my-portfolio/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-FF6F91?style=for-the-badge&logo=googlechrome&logoColor=white)](https://web-niyranzo.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nicoleyranzo/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yranzo.nicole@gmail.com)
 

@@ -143,8 +143,8 @@ integrated into real-world web applications.
 ⌨ **Web Application Development (DAW)**  
 IES Politécnico Hermenegildo Lanz — Granada
 
-🖰 **Multiplatform Application Development (DAW)**  
-IES Politécnico Hermenegildo Lanz — Granada
+🖰 **Multiplatform Application Development (DAM)**  
+IES Zaidin Vergelez — Granada
 
 ☻ **Programming with AI & Prompting**  
 210 hours
